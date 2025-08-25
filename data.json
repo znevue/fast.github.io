@@ -1,0 +1,21 @@
+{
+  "meta": { "version": 1 },
+  "categories": [
+    {
+      "id": "net-001",
+      "name": "交换机安装与维护",
+      "links": [
+        { "id": "l-1", "title": "Cisco 安装指南", "url": "https://www.cisco.com/", "note": "通用安装说明与最佳实践" },
+        { "id": "l-2", "title": "H3C 技术支持", "url": "https://www.h3c.com/cn/Service/", "note": "手册下载、案例库" }
+      ]
+    },
+    {
+      "id": "srv-001",
+      "name": "服务器 BIOS / 固件",
+      "links": [
+        { "id": "l-3", "title": "Dell BIOS 指南", "url": "https://www.dell.com/support/home/zh-cn", "note": "型号选择后查看 BIOS 文档" },
+        { "id": "l-4", "title": "HPE 文档", "url": "https://support.hpe.com/hpesc/public/home", "note": "固件与维护手册" }
+      ]
+    }
+  ]
+}
